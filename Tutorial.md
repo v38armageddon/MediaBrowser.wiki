@@ -1,26 +1,4 @@
-Here you can find some tutorials about MediaBrowser.
+# The Wiki has moved!
+For new documentation, go to:
 
-## General
-
-[TODO]
-
-***
-
-
-## Xbox
-
-### How to navigate through Bing Map?
-
-[TODO]
-
-### How to show a picture?
-
-[TODO]
-
-### How to play a music?
-
-[TODO]
-
-### How to play a video?
-
-[TODO]
+> https://docs.v38armageddon.net/software/mediabrowser
